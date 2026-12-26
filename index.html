@@ -21,12 +21,17 @@ h1{font-size:clamp(38px,6vw,66px);line-height:1.04;margin:10px 0 15px;letter-spa
 .section{padding:55px 5%;max-width:1260px;margin:auto}.section-title{text-align:center;margin:0 0 8px;font-size:34px;color:var(--navy)}.subtitle{text-align:center;color:#637185;margin:0 0 30px}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.card{border-radius:18px;padding:26px 18px;background:var(--light);text-align:center;border:1px solid #e5edf8;transition:transform .2s}.card:hover{transform:translateY(-4px)}.icon{font-size:48px}.card h3{margin:10px 0 4px}.card p{font-size:14px;color:#657185;min-height:42px}.card .btn{font-size:13px;padding:10px 16px;background:#086fea}
 .band{background:var(--navy);color:white;padding:36px 5%}.benefits{max-width:1160px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}.benefits strong{display:block;font-size:17px}.benefits span{font-size:14px;color:#c6d8eb}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.about-box{background:#eaf4ff;border-radius:20px;padding:28px}.about-box .icon{font-size:55px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.about-box{background:#eaf4ff;border-radius:20px;padding:28px;text-align:center;box-shadow:0 12px 35px #082b5010}
+.founder-photo{width:min(100%,260px);height:300px;object-fit:cover;object-position:center 28%;border-radius:18px;display:block;margin:0 auto 18px;box-shadow:0 10px 25px #06182b24}
+.founder-name{font-size:27px;font-weight:900;color:var(--navy);margin:4px 0}
+.founder-role{display:inline-block;color:#0878ef;font-weight:800;font-size:14px;letter-spacing:.4px;margin-bottom:8px}
+.about-box p{color:#526174;margin:8px auto 0;max-width:390px}
 .contact{background:#f3f8ff;text-align:center;padding:55px 5%}.contact h2{font-size:32px;margin:0 0 8px}.contact p{color:#5c6c80}
 footer{background:#020d19;color:#fff;padding:28px 5%;text-align:center}footer .logo{color:white}footer p{color:#b8c7d8;font-size:13px}
 .wa-float{position:fixed;right:18px;bottom:18px;z-index:10;background:#0aaa4b;color:#fff;border-radius:40px;padding:13px 18px;font-weight:800;box-shadow:0 8px 25px #001a3344}
 @media(max-width:800px){header{flex-wrap:wrap;justify-content:center;text-align:center}nav{order:3;width:100%;justify-content:center;gap:14px;flex-wrap:wrap}.header-btn{display:none}.hero-inner{grid-template-columns:1fr;text-align:center}.hero p{margin-left:auto;margin-right:auto}.hero-art{font-size:85px}.grid{grid-template-columns:repeat(2,1fr)}.benefits{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}}
-@media(max-width:460px){.grid{grid-template-columns:1fr}.hero{padding-top:45px;padding-bottom:45px}.section-title{font-size:28px}.wa-float{right:10px;bottom:10px;padding:11px 14px;font-size:13px}}
+@media(max-width:460px){.grid{grid-template-columns:1fr}.hero{padding-top:45px;padding-bottom:45px}.section-title{font-size:28px}.wa-float{right:10px;bottom:10px;padding:11px 14px;font-size:13px}.founder-photo{height:280px}}
 </style>
 </head>
 <body>
@@ -51,7 +56,10 @@ footer{background:#020d19;color:#fff;padding:28px 5%;text-align:center}footer .l
  <article class="card"><div class="icon">🛍️</div><h3>Mobile Accessories</h3><p>Useful accessories for phones and devices.</p><a class="btn" href="https://wa.me/917825995911?text=Hello%2C%20please%20share%20your%20mobile%20accessories%20range." target="_blank" rel="noopener">Enquire Now</a></article>
 </div></section>
 <section class="band"><div class="benefits"><div>✅<strong>Product Enquiries</strong><span>Ask about current availability</span></div><div>💬<strong>Direct Contact</strong><span>Chat with us on WhatsApp</span></div><div>📦<strong>Bulk Enquiries</strong><span>Retailer and wholesale requests</span></div><div>🤝<strong>Business Support</strong><span>Discuss your requirements</span></div></div></section>
-<section class="section" id="about"><div class="about"><div><div class="eyebrow">Who we are</div><h2 class="section-title" style="text-align:left">About CRNBK WORLD</h2><p>CRNBK WORLD is focused on mobile phones and accessories, including earphones, chargers and cables. We welcome product enquiries from individual customers, retailers and business buyers.</p><p>Contact us directly to discuss products, current pricing, availability and bulk requirements.</p><a class="btn" href="https://wa.me/917825995911?text=Hello%20CRNBK%20WORLD%2C%20I%20have%20a%20business%20enquiry." target="_blank" rel="noopener">Business Enquiry</a></div><div class="about-box"><div class="icon">🌐 📱 📦</div><h3>Let’s do business</h3><p>Have a product request or wholesale enquiry? Send us a message on WhatsApp and tell us what you need.</p></div></div></section>
+<section class="section" id="about"><div class="about">
+ <div><div class="eyebrow">Who we are</div><h2 class="section-title" style="text-align:left">About CRNBK WORLD</h2><p>CRNBK WORLD is focused on mobile phones and accessories, including earphones, chargers and cables. We welcome product enquiries from individual customers, retailers and business buyers.</p><p>Contact us directly to discuss products, current pricing, availability and bulk requirements.</p><a class="btn" href="https://wa.me/917825995911?text=Hello%20CRNBK%20WORLD%2C%20I%20have%20a%20business%20enquiry." target="_blank" rel="noopener">Business Enquiry</a></div>
+ <div class="about-box"><img class="founder-photo" src="bikki-shaw.png" alt="Bikki Shaw, founder of CRNBK WORLD"><div class="founder-name">Bikki Shaw</div><div class="founder-role">Founder &amp; Owner · CRNBK WORLD</div><p>Welcome to CRNBK WORLD. We are here to help with your mobile phone and accessories enquiries.</p></div>
+</div></section>
 <section class="contact" id="contact"><h2>Contact CRNBK WORLD</h2><p>For product prices, availability, bulk orders or business enquiries, message us directly.</p><a class="btn" href="https://wa.me/917825995911?text=Hello%20CRNBK%20WORLD%2C%20I%20want%20to%20make%20an%20enquiry." target="_blank" rel="noopener">🟢 WhatsApp: 7825995911</a></section>
 </main>
 <footer><div class="logo">CRNBK <span>WORLD</span></div><p>Mobile Phones · Earphones · Chargers · Accessories</p><p>© <span id="year"></span> CRNBK WORLD. All rights reserved.</p><p>Please confirm product availability and pricing directly with us.</p></footer>
