@@ -1,303 +1,306 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CRNBK WORLD - Smart Technology</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CRNBK WORLD - Mobile phones, earphones, chargers and mobile accessories. Contact us for product and bulk enquiries.">
+<title>CRNBK WORLD | Mobile Phones & Accessories</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-:root{--blue:#078cff;--bg:#030a18;--panel:#0b1930}
-<div class="about">
-  <img src="founder.png"
-       alt="BIKKI SHAW"
-       style="width:150px;height:160px;
-       object-fit:cover;border-radius:12px;">
-body{font-family:Arial,sans-serif;background:var(--bg);color:white}
+:root{
+  --purple:#6500d8;
+  --purple-dark:#21005f;
+  --blue:#075bea;
+  --blue-deep:#071b78;
+  --pink:#d400ff;
+  --ink:#17123d;
+  --muted:#625d7c;
+  --pale:#f3efff;
+  --white:#fff;
+  --green:#08b84f;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
 a{text-decoration:none;color:inherit}
-button{cursor:pointer;border:0}
-.topbar{background:#020714;padding:12px 3%;display:flex;
-justify-content:space-between;gap:12px;flex-wrap:wrap;
-font-size:13px;border-bottom:1px solid #17334f}
+.topbar{
+  background:linear-gradient(90deg,var(--purple-dark),#35008f,var(--purple-dark));
+  color:#fff;padding:9px 4%;display:flex;justify-content:space-between;gap:12px;
+  flex-wrap:wrap;font-size:13px;font-weight:700
+}
 .topbar span{margin-right:18px}
-.social{color:#09a8ff}
-.header{display:flex;align-items:center;justify-content:space-between;
-padding:17px 3%;gap:20px;flex-wrap:wrap;background:#061226}
-.logo{font-size:29px;font-weight:900;font-style:italic}
-.logo b{color:#08aaff}
-.search{display:flex;flex:1;max-width:570px;min-width:220px}
-.search input{width:100%;padding:14px;border:0;border-radius:30px 0 0 30px}
-.search button{padding:0 22px;background:var(--blue);
-color:white;border-radius:0 30px 30px 0;font-size:18px}
-.account{font-size:14px;line-height:1.6}
-nav{display:flex;justify-content:space-around;align-items:center;
-background:#0b1930;border-top:1px solid #244264;
-border-bottom:2px solid #078cff;padding:16px 2%;
-gap:12px;flex-wrap:wrap}
-nav a{font-size:14px;font-weight:bold}
-nav a:hover{color:#08aaff}
-.hero{min-height:330px;padding:40px 6%;display:flex;
-align-items:center;justify-content:space-between;gap:20px;
-background:linear-gradient(110deg,#020918,#063b7c,#020918);
-position:relative;overflow:hidden}
-.hero-text{max-width:480px;z-index:1}
-.hero h3{font-size:23px}
-.hero h1{font-size:49px;margin:10px 0}
-.hero h1 span{color:#079dff}
-.hero p{font-size:19px;line-height:1.6}
-.hero .shop{display:inline-block;background:#078cff;
-padding:14px 27px;border-radius:30px;margin-top:22px;font-weight:bold}
-.hero-img{width:48%;height:280px;object-fit:contain;
-filter:drop-shadow(0 0 22px #078cff)}
-.offer{position:absolute;right:3%;top:20px;background:#ffc400;
-color:#111;padding:13px;font-size:24px;font-weight:900;
-transform:rotate(7deg);border-radius:12px}
-.benefits{display:grid;grid-template-columns:repeat(4,1fr);
-background:#0b1930;border:1px solid #244264;
-border-radius:12px;margin:12px 2%;padding:18px 8px;gap:12px}
-.benefit{text-align:center;border-right:1px solid #66809c}
+.header{
+  max-width:1250px;margin:auto;padding:14px 4%;display:flex;align-items:center;
+  justify-content:space-between;gap:18px;background:#fff
+}
+.brand{display:flex;align-items:center;gap:10px;min-width:210px}
+.brand-mark{
+  width:54px;height:54px;border-radius:16px;display:grid;place-items:center;
+  color:#fff;font-size:30px;background:linear-gradient(135deg,var(--purple),var(--blue));
+  box-shadow:0 6px 18px #6500d833
+}
+.brand-name{font-size:clamp(21px,3vw,30px);font-weight:900;letter-spacing:-1px;color:#17122d;line-height:1.1}
+.brand-name span{color:var(--purple)}
+.tagline{font-size:12px;color:#5b5478;font-weight:700}
+.search{flex:1;max-width:480px;display:flex;border:2px solid #e4d9ff;border-radius:30px;overflow:hidden}
+.search input{border:0;outline:0;padding:13px 17px;flex:1;min-width:0;font-size:14px}
+.search button{border:0;background:linear-gradient(90deg,var(--purple),var(--blue));color:#fff;padding:0 22px;font-size:18px}
+.header-contact{font-size:13px;font-weight:700;text-align:right;color:var(--purple-dark)}
+.nav-wrap{padding:0 2.5% 12px}
+nav{
+  max-width:1250px;margin:auto;border-radius:30px;padding:12px 20px;
+  background:linear-gradient(90deg,var(--purple-dark),#3b00a8,var(--blue-deep));
+  color:#fff;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  font-size:14px;font-weight:700
+}
+nav a:hover{color:#ffd84d}
+.hero{
+  color:#fff;overflow:hidden;position:relative;
+  background:radial-gradient(circle at 78% 45%,#25b8ff 0,#075bea 25%,#1722a5 58%,#6500d8 100%);
+}
+.hero:before{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(120deg,transparent 0 42%,#ffffff18 43%,transparent 56%);
+  pointer-events:none
+}
+.hero-inner{
+  max-width:1250px;min-height:340px;margin:auto;padding:48px 6%;
+  display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:25px;position:relative
+}
+.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:800;color:#d9d0ff}
+.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.02;margin:8px 0 12px;letter-spacing:-2px}
+.hero h1 span{color:#ef53ff}
+.hero p{max-width:600px;font-size:18px;color:#f1efff;margin:0 0 22px}
+.btn{
+  display:inline-block;border:0;border-radius:30px;padding:13px 23px;
+  background:linear-gradient(90deg,#a000f5,#6500d8);color:#fff;font-weight:800;
+  box-shadow:0 7px 18px #17005b35;cursor:pointer
+}
+.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn-green{background:var(--green);box-shadow:0 7px 18px #003f1e40}
+.hero-art{display:flex;align-items:center;justify-content:center;gap:12px;min-height:220px}
+.device{
+  width:125px;height:220px;border:7px solid #171b39;border-radius:25px;
+  background:linear-gradient(145deg,#1bd0ff,#3434d9 50%,#c000e9);
+  box-shadow:0 18px 35px #08004d77;transform:rotate(10deg);position:relative
+}
+.device:before{content:"";position:absolute;inset:12px 8px;border-radius:13px;background:
+  radial-gradient(circle at 25% 25%,#fff 0 5px,transparent 6px),
+  radial-gradient(circle at 70% 30%,#ffcf4a 0 7px,transparent 8px),
+  radial-gradient(circle at 35% 65%,#fff 0 7px,transparent 8px),
+  linear-gradient(145deg,#42d7ff,#1727bd 55%,#a600df)}
+.device:after{content:"";position:absolute;top:4px;left:40%;width:25px;height:5px;border-radius:8px;background:#15152a}
+.gadget{font-size:75px;filter:drop-shadow(0 12px 10px #08004d66)}
+.promo-badge{position:absolute;right:5%;top:28px;background:#ffdb00;color:#1c1450;
+  padding:12px 18px;border-radius:12px;font-weight:900;transform:rotate(7deg)}
+.benefit-strip{max-width:1200px;margin:16px auto;padding:18px 22px;border-radius:18px;
+  background:linear-gradient(90deg,#f0eaff,#e7efff);display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.benefit{text-align:center;border-right:1px solid #b9a5f4;padding:4px 8px}
 .benefit:last-child{border:0}
-.benefit strong{color:#0b9fff;font-size:19px}
-.benefit p{font-size:13px;margin-top:6px}
-section{padding:24px 2%}
-.section-head{display:flex;justify-content:space-between;
-align-items:center;margin-bottom:20px;gap:10px}
-.section-head h2{font-size:24px}
-.section-head h2 span{color:#0aa5ff}
-.view{color:#0aa5ff;border:1px solid #078cff;
-padding:8px 14px;border-radius:25px;font-size:13px}
-.categories{display:grid;grid-template-columns:repeat(8,1fr);gap:15px}
-.category{text-align:center}
-.category img{width:100px;height:100px;max-width:100%;
-object-fit:contain;background:#102342;border:3px solid #078cff;
-border-radius:50%;padding:9px;box-shadow:0 0 12px #075db0}
-.category p{margin-top:9px;font-weight:bold;font-size:13px}
-.products{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
-.product{background:#fff;color:#172033;border-radius:12px;
-overflow:hidden;position:relative;padding-bottom:15px;text-align:center}
-.product img{width:100%;height:175px;object-fit:contain;padding:10px}
-.product h3{font-size:15px;margin:8px}
-.product p{font-size:14px;color:#078cff;font-weight:bold}
-.product button{background:#078cff;color:white;
-padding:10px 17px;border-radius:20px;margin-top:10px}
-.discount{position:absolute;top:10px;right:8px;
-background:#ed1643;color:white;padding:6px 10px;
-border-radius:20px;font-size:12px;font-weight:bold}
-.old{text-decoration:line-through;color:#888;font-size:12px}
-.banner2{margin:20px 2%;padding:35px;
-background:linear-gradient(100deg,#062a58,#087fe5);
-border-radius:15px;display:flex;justify-content:space-between;
-align-items:center;gap:20px;flex-wrap:wrap}
-.banner2 h2{font-size:30px}
-.banner2 a{background:#fff;color:#0567bd;
-padding:12px 22px;border-radius:25px;font-weight:bold}
-.deals{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.deal{background:linear-gradient(135deg,#102d50,#071426);
-padding:22px;border:1px solid #087fe5;border-radius:12px}
-.deal h3{color:#0aa5ff;margin-bottom:10px}
-.deal p{line-height:1.7}
-.about{display:flex;align-items:center;gap:25px;
-background:#0b1930;padding:25px;border-radius:15px}
-.about img{width:150px;height:160px;object-fit:cover;
-object-position:top;border-radius:12px;border:2px solid #078cff}
-.about p{line-height:1.8;color:#ccd8e8}
-.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.review{background:#10233c;padding:20px;border-radius:12px;line-height:1.7}
-.stars{color:#ffc400}
-.newsletter{text-align:center;padding:35px 15px;
-background:#092b50;border-radius:14px;margin:20px 2%}
-.newsletter input{padding:13px;border:0;border-radius:25px;
-max-width:280px;width:65%;margin-top:17px}
-.newsletter button{padding:13px 20px;border-radius:25px;
-background:#078cff;color:white}
-footer{background:#020714;padding:35px 4%;
-display:grid;grid-template-columns:repeat(4,1fr);gap:25px}
-footer h3{color:#079dff;margin-bottom:13px}
-footer p,footer a{display:block;color:#c4cede;
-font-size:14px;line-height:2}
-.copyright{text-align:center;background:#01040b;
-padding:17px;color:#aab6c8;font-size:13px}
-@media(max-width:800px){
- .categories{grid-template-columns:repeat(4,1fr)}
- .products{grid-template-columns:repeat(2,1fr)}
- .benefits{grid-template-columns:repeat(2,1fr)}
- .benefit:nth-child(2){border:0}
- .hero h1{font-size:36px}
- .hero-img{width:45%;height:200px}
- footer{grid-template-columns:repeat(2,1fr)}
+.benefit b{display:block;color:var(--purple-dark);font-size:15px}
+.benefit small{color:var(--muted)}
+.section{max-width:1250px;margin:auto;padding:34px 4%}
+.section-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
+.section-heading h2{font-size:28px;margin:0;color:#18123e}
+.section-heading h2 span{color:var(--purple)}
+.view-all{border:1px solid var(--purple);border-radius:24px;padding:7px 14px;color:var(--purple);font-weight:700;font-size:13px}
+.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.category{
+  border:1px solid #ded2ff;border-radius:20px;padding:20px 12px;text-align:center;
+  background:linear-gradient(145deg,#fff,#f4f0ff);box-shadow:0 5px 16px #26007812;
+  transition:.2s
+}
+.category:hover,.product:hover{transform:translateY(-4px);box-shadow:0 10px 24px #26007820}
+.category-icon{
+  width:92px;height:92px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;
+  color:#fff;font-size:47px;background:linear-gradient(135deg,var(--purple),var(--blue));
+  border:5px solid #d7c7ff;box-shadow:0 5px 15px #6500d833
+}
+.category h3{margin:5px 0 12px;font-size:17px}
+.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.product{
+  border:1px solid #e2d9ff;border-radius:18px;padding:18px 14px;text-align:center;
+  background:#fff;box-shadow:0 5px 16px #26007812;transition:.2s
+}
+.product-icon{height:105px;border-radius:14px;display:grid;place-items:center;
+  font-size:60px;background:linear-gradient(135deg,#eee7ff,#e8f4ff);margin-bottom:12px}
+.product h3{margin:7px 0;font-size:17px}
+.product p{margin:0 0 12px;color:var(--muted);font-size:13px}
+.sale-banner{
+  margin:10px auto 0;max-width:1200px;border-radius:20px;padding:25px 4%;
+  color:#fff;background:linear-gradient(100deg,#6500d8,#0929bd,#0878ef);
+  display:flex;align-items:center;justify-content:space-between;gap:20px
+}
+.sale-banner h2{margin:0;font-size:26px}
+.sale-banner p{margin:3px 0 0}
+.sale-banner .btn{background:#fff;color:var(--purple-dark);white-space:nowrap}
+.about-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:25px;align-items:center}
+.about-logo{border-radius:20px;min-height:190px;display:grid;place-items:center;text-align:center;
+  color:#fff;font-size:30px;font-weight:900;background:linear-gradient(135deg,var(--purple),var(--blue))}
+.about-logo small{display:block;font-size:13px}
+.about-copy h2{margin:0 0 10px;font-size:28px}
+.about-copy p{color:var(--muted)}
+.contact-panel{background:linear-gradient(120deg,#f1eaff,#eaf2ff);border-radius:20px;padding:28px;text-align:center}
+.contact-panel h2{margin:0 0 8px}
+.contact-panel p{color:var(--muted)}
+footer{background:linear-gradient(110deg,#1c0058,#090e55);color:#fff;padding:36px 5% 18px}
+.footer-grid{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+footer h3{margin:0 0 12px;color:#e8d9ff}
+footer p,footer a{color:#e5e2f4;font-size:14px}
+.copyright{max-width:1200px;margin:25px auto 0;padding-top:15px;border-top:1px solid #ffffff35;
+  display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px}
+.wa-float{position:fixed;right:16px;bottom:16px;z-index:10;background:#08b84f;color:#fff;
+  border-radius:30px;padding:13px 18px;font-weight:800;box-shadow:0 7px 22px #0003}
+@media(max-width:850px){
+  .header{flex-wrap:wrap;justify-content:center;text-align:center}
+  .brand{justify-content:center}.search{order:3;flex-basis:100%;max-width:none}
+  .header-contact{display:none}
+  nav{justify-content:center}
+  .hero-inner{grid-template-columns:1fr;text-align:center;padding:40px 6%}
+  .hero p{margin-left:auto;margin-right:auto}
+  .hero-art{min-height:180px}
+  .promo-badge{top:12px;right:4%}
+  .benefit-strip{margin:12px 3%;grid-template-columns:repeat(2,1fr)}
+  .benefit:nth-child(2){border-right:0}
+  .category-grid,.product-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
 }
 @media(max-width:480px){
- .hero{padding:30px 5%;min-height:300px}
- .hero h1{font-size:30px}
- .hero p{font-size:15px}
- .hero-img{width:100%;height:145px}
- .offer{font-size:15px}
- .categories{grid-template-columns:repeat(4,1fr);gap:12px}
- .category img{height:70px;width:70px}
- .category p{font-size:11px}
- .products{gap:10px}
- .product img{height:125px}
- .product h3{font-size:13px}
- .deals,.reviews{grid-template-columns:1fr}
- .about{flex-direction:column;text-align:center}
- nav{justify-content:center}
- nav a{font-size:12px}
+  .topbar{justify-content:center;text-align:center}
+  .topbar span{margin:0 6px}
+  .brand-mark{width:45px;height:45px}
+  nav{font-size:12px;padding:12px 10px;gap:12px}
+  .hero h1{font-size:40px}
+  .hero p{font-size:16px}
+  .gadget{font-size:52px}
+  .device{width:95px;height:170px}
+  .benefit-strip{padding:12px 8px}
+  .benefit b{font-size:13px}
+  .section{padding:26px 4%}
+  .section-heading h2{font-size:23px}
+  .category-grid,.product-grid{gap:10px}
+  .category{padding:14px 7px}
+  .category-icon{width:72px;height:72px;font-size:36px}
+  .category h3{font-size:14px}
+  .product{padding:12px 8px}
+  .sale-banner{margin:8px 3%;padding:20px;display:block;text-align:center}
+  .sale-banner .btn{margin-top:12px}
+  .footer-grid{grid-template-columns:1fr}
+  .wa-float{right:10px;bottom:10px;font-size:13px}
 }
 </style>
 </head>
 <body>
-
 <div class="topbar">
- <div>🚚 Free Shipping on Orders Above ₹499
- &nbsp; | &nbsp; 🛡️ 100% Genuine Products
- &nbsp; | &nbsp; 🎧 24/7 Customer Support</div>
- <div class="social">Follow Us: ▶️ 📘 📸 🟢</div>
+  <div><span>🚚 Free Shipping</span><span>🛡️ Secure Payments</span><span>↩️ Easy Returns</span><span>🎧 Customer Support</span></div>
+  <div>Follow Us: Facebook · YouTube · WhatsApp</div>
 </div>
 
-<header class="header">
- <div class="logo">🔵 CRNBK <b>WORLD</b><small style="display:block;font-size:12px">Smart Technology. Better Life.</small></div>
- <div class="search">
-  <input id="search" placeholder="Search mobiles, earphones, chargers...">
-  <button onclick="searchProducts()">⌕</button>
- </div>
- <div class="account">♙ My Account<br>Login / Register</div>
- <div class="account">🛒 My Cart<br>₹0</div>
+<header class="header" id="home">
+  <a class="brand" href="#home">
+    <div class="brand-mark">🛍️</div>
+    <div><div class="brand-name">CRNBK <span>WORLD</span></div><div class="tagline">Smart Choice · Better Life</div></div>
+  </a>
+  <form class="search" onsubmit="event.preventDefault(); document.getElementById('products').scrollIntoView({behavior:'smooth'});">
+    <input type="search" placeholder="Search mobiles, earphones, chargers..." aria-label="Search products">
+    <button type="submit" aria-label="Search">⌕</button>
+  </form>
+  <div class="header-contact">Product Enquiries<br>+91 7825995911</div>
 </header>
 
-<nav>
- <a href="#categories">☰ All Categories</a>
- <a href="#">⌂ Home</a>
- <a href="#products">📱 Mobiles</a>
- <a href="#products">🎧 Earphones</a>
- <a href="#products">🔌 Chargers</a>
- <a href="#products">▣ Accessories</a>
- <a href="#deals">🏷️ Offers</a>
- <a href="#about">About Us</a>
- <a href="#contact">Contact</a>
-</nav>
-
-<div class="hero">
- <div class="hero-text">
-  <h3>Upgrade Your World with</h3>
-  <h1>CRNBK <span>WORLD</span></h1>
-  <p>Latest Mobiles | Premium Earphones<br>
-  Fast Chargers | Stylish Accessories</p>
-  <a class="shop" href="#products">Shop Now →</a>
- </div>
- <img class="hero-img"
- src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=900"
- alt="Latest smartphone">
- <div class="offer">UP TO<br>70% OFF</div>
+<div class="nav-wrap">
+  <nav>
+    <a href="#products">☰ All Categories</a>
+    <a href="#home">⌂ Home</a>
+    <a href="#products">▣ Mobiles</a>
+    <a href="#products">♫ Earphones</a>
+    <a href="#products">⚡ Chargers</a>
+    <a href="#products">▣ Accessories</a>
+    <a href="#offers">★ Offers</a>
+    <a href="#about">ⓘ About Us</a>
+    <a href="#contact">✉ Contact</a>
+  </nav>
 </div>
 
-<div class="benefits">
- <div class="benefit"><strong>🚚 Free Shipping</strong><p>On ₹499+</p></div>
- <div class="benefit"><strong>🛡️ Secure Payments</strong><p>100% Safe</p></div>
- <div class="benefit"><strong>🔄 Easy Returns</strong><p>Within 7 Days</p></div>
- <div class="benefit"><strong>🎧 Customer Support</strong><p>We're Always Here</p></div>
-</div>
-
-<section id="categories">
- <div class="section-head"><h2>Shop by <span>Category</span></h2><a class="view" href="#products">View All →</a></div>
- <div class="categories">
-  <div class="category"><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=250"><p>Mobiles</p></div>
-  <div class="category"><img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=250"><p>Earphones</p></div>
-  <div class="category"><img src="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=250"><p>Chargers</p></div>
-  <div class="category"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=250"><p>Cables</p></div>
-  <div class="category"><img src="https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=250"><p>Power Bank</p></div>
-  <div class="category"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=250"><p>Smart Watches</p></div>
-  <div class="category"><img src="https://images.unsplash.com/photo-1603313011101-320f26a4f6f6?w=250"><p>Phone Covers</p></div>
-  <div class="category"><img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=250"><p>Accessories</p></div>
- </div>
-</section>
-
-<section id="products">
- <div class="section-head"><h2>Our <span>Best Sellers</span></h2><a class="view" href="#products">View All Products →</a></div>
- <div class="products" id="product-list">
-  <div class="product"><span class="discount">-20%</span><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400"><h3>Premium Smartphone</h3><p>Explore Products</p><button onclick="addCart()">Add to Cart</button></div>
-  <div class="product"><span class="discount">-30%</span><img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=400"><h3>Wireless Earbuds</h3><p>Explore Products</p><button onclick="addCart()">Add to Cart</button></div>
-  <div class="product"><span class="discount">-25%</span><img src="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=400"><h3>Fast Charger</h3><p>Explore Products</p><button onclick="addCart()">Add to Cart</button></div>
-  <div class="product"><span class="discount">-40%</span><img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=400"><h3>Bluetooth Earbuds</h3><p>Explore Products</p><button onclick="addCart()">Add to Cart</button></div>
-  <div class="product"><span class="discount">-35%</span><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400"><h3>Premium Data Cable</h3><p>Explore Products</p><button onclick="addCart()">Add to Cart</button></div>
- </div>
-</section>
-
-<div class="banner2">
- <div><h2>MEGA TECH SALE 🔥</h2><p>Discover amazing deals on mobile accessories!</p></div>
- <a href="#products">Explore Deals →</a>
-</div>
-
-<section id="deals">
- <div class="section-head"><h2>Special <span>Offers</span></h2></div>
- <div class="deals">
-  <div class="deal"><h3>⚡ Flash Sale</h3><p>Special deals on selected mobile accessories.</p></div>
-  <div class="deal"><h3>🎁 Combo Offers</h3><p>Discover exciting accessory combinations.</p></div>
-  <div class="deal"><h3>🔥 Trending Now</h3><p>Explore popular technology products.</p></div>
- </div>
-</section>
-
-<section id="about">
- <div class="section-head"><h2>About <span>CRNBK WORLD</span></h2></div>
- <div class="about">
-  <img src="founder.png" alt="Founder of CRNBK WORLD">
-  <div>
-   <h2>Welcome to CRNBK WORLD</h2>
-   <p>Smart Technology. Better Life. We bring you mobile phones, earphones, chargers and stylish mobile accessories. Discover technology and accessories in one place.</p>
-   <h3 style="color:#079dff;margin-top:12px">Founder – CRNBK WORLD</h3>
+<main>
+<section class="hero">
+  <div class="promo-badge">SPECIAL<br>DEALS</div>
+  <div class="hero-inner">
+    <div>
+      <div class="eyebrow">Upgrade Your World With</div>
+      <h1>CRNBK <span>WORLD</span></h1>
+      <p>Mobile Phones & Accessories<br>Smart Technology. Better Life.<br>Explore mobiles, earphones, chargers, cables and more.</p>
+      <a class="btn btn-green" href="https://wa.me/917825995911?text=Hello%20CRNBK%20WORLD%2C%20please%20share%20your%20product%20details." target="_blank" rel="noopener">WhatsApp for Enquiry →</a>
+    </div>
+    <div class="hero-art" aria-label="Mobile phone and accessories illustration">
+      <span class="gadget">🎧</span><div class="device"></div><span class="gadget">🔌</span>
+    </div>
   </div>
- </div>
 </section>
 
-<section>
- <div class="section-head"><h2>Customer <span>Reviews</span></h2></div>
- <div class="reviews">
-  <div class="review"><div class="stars">★★★★★</div><p>Great collection of mobile accessories!</p><b>Customer Review</b></div>
-  <div class="review"><div class="stars">★★★★★</div><p>Nice shopping experience and product selection.</p><b>Customer Review</b></div>
-  <div class="review"><div class="stars">★★★★★</div><p>Good variety of technology products.</p><b>Customer Review</b></div>
- </div>
-</section>
-
-<div class="newsletter">
- <h2>Stay Updated with CRNBK WORLD</h2>
- <p>Discover new products and special offers.</p>
- <input type="email" placeholder="Enter your email">
- <button onclick="alert('Thank you for your interest!')">Subscribe</button>
+<div class="benefit-strip">
+  <div class="benefit"><b>💎 Product Enquiries</b><small>Get the Best Deals</small></div>
+  <div class="benefit"><b>🟢 WhatsApp Contact</b><small>+91 7825995911</small></div>
+  <div class="benefit"><b>📦 Bulk Enquiries</b><small>For Business</small></div>
+  <div class="benefit"><b>🤝 Business Support</b><small>Grow Together</small></div>
 </div>
 
-<footer id="contact">
- <div><h3>CRNBK WORLD</h3><p>Smart Technology. Better Life.</p><p>Your destination for mobile phones and accessories.</p></div>
- <div><h3>Quick Links</h3><a href="#">Home</a><a href="#about">About Us</a><a href="#products">Products</a><a href="#contact">Contact</a></div>
- <div><h3>Customer Service</h3><p>Shipping Information</p><p>Return Policy</p><p>Privacy Policy</p><p>Terms & Conditions</p></div>
- <div><h3>Contact Us</h3><p>📧 Contact for enquiries</p><p>🎧 Customer Support</p><p>🌐 CRNBK WORLD</p></div>
+<section class="section" id="products">
+  <div class="section-heading"><h2>Shop by <span>Category</span></h2><a class="view-all" href="#contact">View All →</a></div>
+  <div class="category-grid">
+    <article class="category"><div class="category-icon">📱</div><h3>Mobile Phones</h3><a class="btn" href="https://wa.me/917825995911?text=Hello%2C%20I%20am%20interested%20in%20mobile%20phones." target="_blank" rel="noopener">Explore Products →</a></article>
+    <article class="category"><div class="category-icon">🎧</div><h3>Earphones</h3><a class="btn" href="https://wa.me/917825995911?text=Hello%2C%20I%20am%20interested%20in%20earphones." target="_blank" rel="noopener">Explore Products →</a></article>
+    <article class="category"><div class="category-icon">🔌</div><h3>Chargers & Cables</h3><a class="btn" href="https://wa.me/917825995911?text=Hello%2C%20I%20am%20interested%20in%20chargers%20and%20cables." target="_blank" rel="noopener">Explore Products →</a></article>
+    <article class="category"><div class="category-icon">⌚</div><h3>Mobile Accessories</h3><a class="btn" href="https://wa.me/917825995911?text=Hello%2C%20please%20share%20your%20mobile%20accessories%20range." target="_blank" rel="noopener">Explore Products →</a></article>
+  </div>
+</section>
+
+<section class="section" id="offers">
+  <div class="section-heading"><h2>Popular <span>Enquiries</span></h2></div>
+  <div class="product-grid">
+    <article class="product"><div class="product-icon">📱</div><h3>Smartphones</h3><p>Ask about available models and prices.</p><a class="btn" href="https://wa.me/917825995911?text=Please%20share%20smartphone%20details." target="_blank" rel="noopener">Enquire Now</a></article>
+    <article class="product"><div class="product-icon">🎧</div><h3>Wireless Audio</h3><p>Earphones and headphones enquiries.</p><a class="btn" href="https://wa.me/917825995911?text=Please%20share%20earphone%20details." target="_blank" rel="noopener">Enquire Now</a></article>
+    <article class="product"><div class="product-icon">🔋</div><h3>Fast Chargers</h3><p>Ask about chargers and cables.</p><a class="btn" href="https://wa.me/917825995911?text=Please%20share%20charger%20and%20cable%20details." target="_blank" rel="noopener">Enquire Now</a></article>
+    <article class="product"><div class="product-icon">⌚</div><h3>Smart Accessories</h3><p>Explore accessories for your devices.</p><a class="btn" href="https://wa.me/917825995911?text=Please%20share%20mobile%20accessories%20details." target="_blank" rel="noopener">Enquire Now</a></article>
+  </div>
+</section>
+
+<div class="sale-banner">
+  <div><h2>🔥 MEGA TECH SALE</h2><p>Discover great deals on mobile phones and accessories.</p></div>
+  <a class="btn" href="https://wa.me/917825995911?text=Hello%20CRNBK%20WORLD%2C%20please%20share%20your%20latest%20offers." target="_blank" rel="noopener">Explore Deals →</a>
+</div>
+
+<section class="section" id="about">
+  <div class="section-heading"><h2>About <span>CRNBK WORLD</span></h2></div>
+  <div class="about-grid">
+    <div class="about-logo">🛍️<br>CRNBK WORLD<small>Smart Choice · Better Life</small></div>
+    <div class="about-copy">
+      <h2>Welcome to CRNBK WORLD</h2>
+      <p>We bring you mobile phones, earphones, chargers, cables and stylish mobile accessories. Our goal is to provide helpful product information, great service and a better shopping experience.</p>
+      <p>Contact us for product details, current prices, availability and bulk business enquiries.</p>
+      <a class="btn" href="https://wa.me/917825995911?text=Hello%20CRNBK%20WORLD%2C%20I%20have%20a%20business%20enquiry." target="_blank" rel="noopener">Business Enquiry →</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="contact-panel">
+    <h2>Contact CRNBK WORLD</h2>
+    <p>For product details, prices, availability and bulk orders, contact us directly.</p>
+    <a class="btn btn-green" href="https://wa.me/917825995911?text=Hello%20CRNBK%20WORLD%2C%20I%20want%20to%20make%20an%20enquiry." target="_blank" rel="noopener">WhatsApp: +91 7825995911</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div><h3>CRNBK WORLD</h3><p>Mobile Phones · Earphones · Chargers · Accessories</p><p>Smart Technology. Better Life.</p></div>
+    <div><h3>Quick Links</h3><p><a href="#home">Home</a> · <a href="#products">Products</a> · <a href="#about">About Us</a> · <a href="#contact">Contact</a></p></div>
+    <div><h3>Contact Us</h3><p>WhatsApp: +91 7825995911</p><p>India</p></div>
+  </div>
+  <div class="copyright"><span>© <span id="year"></span> CRNBK WORLD. All Rights Reserved.</span><span>Smart Technology. Better Life.</span></div>
 </footer>
-<div class="copyright">© 2026 CRNBK WORLD. All Rights Reserved.</div>
 
-<script>
-let cart=0;
-function addCart(){
- cart++;
- document.querySelectorAll('.account')[1].innerHTML='🛒 My Cart<br>'+cart+' item(s)';
- alert('Product added to demo cart!');
-}
-function searchProducts(){
- let q=document.getElementById('search').value.toLowerCase();
- document.querySelectorAll('.product').forEach(p=>{
-  p.style.display=p.innerText.toLowerCase().includes(q)?'block':'none';
- });
- document.getElementById('products').scrollIntoView();
-}
-</script>
+<a class="wa-float" href="https://wa.me/917825995911?text=Hello%20CRNBK%20WORLD" target="_blank" rel="noopener">☏ WhatsApp</a>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
-<div class="about">
-  <img src="founder.png"
-       alt="BIKKI SHAW"
-       style="width:150px;height:160px;
-       object-fit:cover;border-radius:12px;">
-
-  <div>
-    <h2>BIKKI SHAW</h2>
-    <h3>Founder – CRNBK WORLD</h3>
-    <p>Smart Technology. Better Life.</p>
-  </div>
-</div>
 </html>
